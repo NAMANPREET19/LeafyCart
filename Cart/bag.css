@@ -1,0 +1,186 @@
+
+body{
+ background-color: rgb(228, 225, 225);
+}
+
+.main {
+  width: 90vw;
+  height:max-content;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-start;
+  gap: 40px;
+}
+.addtobag{
+    margin-top: 5px;
+    border-radius: 4px;
+    height: 30px;
+    color: aliceblue;
+    background-color: rgb(54, 54, 90);
+    cursor:pointer;
+    }
+    .cart{
+  position: relative;
+  cursor: pointer;
+    }
+.bagitem-count{
+  position: absolute;
+  top: -5px;
+  right: 16px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  padding: 2px 6px;
+}
+.bagitemcontainer{
+display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:center ;
+     justify-content: left;
+  height:max-content;
+  width:70vw;
+  margin-top: 90px;
+  margin-left: 70px;
+  margin-bottom: 20px;
+}
+.leftpart{
+    display:flex;
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: left;
+     width:100% ;
+    height:50% ;
+    margin-top:20px ;
+    border-style:solid;
+    border-color:rgb(216, 210, 210);
+    border-width: 5px;
+}
+
+.productimg{
+   width: 200px  ;
+    height:90% ;
+    margin-top: 13px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.productdetails{
+  margin-top: 13px;
+
+}
+.companyname{
+    font-size: 16px;
+    font-weight: 700;
+}
+.itemname{
+  color: #535766;
+    font-size: 20px;
+}
+.originalprice{
+ text-decoration: line-through;
+    color: #64666d;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.discountedprice{
+ font-size: 14px;
+    font-weight: 700;
+    color: #212433;
+}
+.return{
+   margin-top: 10px;
+}
+.days{
+    font-weight: bolder;
+    font-size: 16px;
+    }
+.text{
+    font-weight: 200;
+    font-size: 16px;
+    }
+    .remove{
+      cursor: pointer;
+      position: absolute;
+      font-size: x-large;
+      font-weight: 500;
+      right:10px ;
+      top:5px ;
+    }
+.emptycart{
+    display: flex;
+  justify-content: center;
+  align-items: center; 
+  height: 80vh; /* full screen */
+  font-style: oblique;
+  font-size: xx-large;
+  color: red;
+  font-weight: bolder;
+}
+.cartsummary{
+  margin-top: 110px;
+width: 30vw;
+height: 45vh ;
+  
+  border-style:solid;
+    border-color:rgb(216, 210, 210);
+    border-width: 5px;
+}
+  
+
+.placeorder{
+  margin-top: 10px;
+  margin-left: 0px;
+width: 30vw;
+height:40vh ;
+}
+.priceheader{
+  color: #535766;
+  margin-left: 100px;
+    font-size:  15px; 
+
+}
+
+.priceitem{
+  font-weight: 500;
+  margin-left: 30px ; 
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-size:  15px; 
+   }
+.hr{
+  margin-top: 10px;
+  margin-right: 10px;
+}
+.mrpvalue{
+  margin-left: 200px;
+}
+.discountvalue{
+    margin-left: 133px;
+    color: green;
+}
+.conveniencevalue{
+    margin-left: 133px;
+}
+.totalpricetag{
+ font-size: 17px;
+  font-weight: bolder;
+
+}
+.totalpricevalue{
+   margin-left: 150px ;
+    font-size: 17px;
+   font-weight: bolder;
+}
+.order{
+  margin-top: 20px;
+  margin-left: 50px;
+  height: 40px;
+  width: 300px;  
+  font-size: 15px;
+  background-color: rgb(224, 52, 52);
+  color: white;
+}

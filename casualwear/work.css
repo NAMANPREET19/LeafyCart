@@ -1,0 +1,177 @@
+*{
+    margin: 0 ;
+     font-family:Arial, Helvetica, sans-serif ; 
+     border:border-box ;  
+     justify-content: space-evenly;
+
+}
+.navbar{
+    background-color:#002844 ; 
+    height: 70px ;
+    color:white ;
+    display: flex; 
+    align-items: center;
+    font-size: 1.1rem;
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;  
+
+}
+.logo{
+    display: flex;
+    height:50px ;
+    width: 60px ;
+    background-image: url("logo1.svg");
+    background-size: contain;
+    cursor:pointer;
+    text-decoration:none ;
+    color: white;
+}
+.logo:hover{
+    border:2.5px #ddfcf7;
+    border-style:inset;
+}
+ #del{
+    margin-left: 15px;
+   
+
+ }
+ .deliver:hover{
+    border:2.5px #ddfcf7;
+    border-style:inset;
+    cursor:pointer;
+ }
+ .navsearch{
+    display: flex;
+ }
+ 
+ #categorys{
+    height: 40px;
+ background-color:#e9e2e2de;
+ border: 0.5px solid #e9e2e2bb;
+ 
+ border-top-left-radius: 6px ;
+ border-bottom-left-radius: 6px ; 
+ }
+ 
+ #searchcolor{
+    height: 38px;
+    width:340px;
+    background-color:#e9e2e2de;
+    border: none;
+    
+}
+.searchicon{
+   display: flex;
+   align-items: center;
+justify-content: center;
+    height: 40px;
+    width:45px;
+    background-color:#e9e2e2de; 
+    border-top-right-radius: 6px  ;
+    border-bottom-right-radius: 6px  ;
+}
+.cart{
+  text-decoration: none;
+  color: white;
+}
+.profileicon{
+    margin-left: 15px ;
+    }
+.carticon{
+    margin-left: 14px ;
+ }
+.wishicon{
+    margin-left: 15px ;
+   }
+  .account:hover{
+    border-style:inset;
+    cursor:pointer;
+  } 
+  .cart:hover{
+    border-style:inset;
+    cursor:pointer;
+  } 
+  .wishlist:hover{
+    border-style:inset;
+    cursor:pointer;
+  } 
+  .back{
+    background-image: url("backimage.jpg") ;
+    height:350px;
+    background-size: cover;
+    display: flex;
+    align-content: center;
+   align-items:center ;
+   margin-top: 70px;
+   }
+   .backcontent{
+   
+    color: white;
+    width:800px ;
+   }
+  .shoplist{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    background-color: #81add6;
+   flex-direction: row;
+   height: 100%;
+   
+  }
+  .b{
+    margin-top: 10px;
+    background-color: #638caf; 
+    height:375px;
+    width: 325px;
+    background-size: contain;
+    color: #002844; 
+  padding:20px ;
+  border-radius: 5%;
+  text-decoration: none;
+    
+  }
+  .b-img{
+    background-size: cover;
+    height:80%; 
+   margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  footer{
+    margin-top:15px ;
+  }
+  .foot1{
+    background-color: #014372;
+    height:50px ; 
+    color:white ; 
+    display:flex ;
+    font-weight: 500;
+    font-size: larger;
+    align-items: center;
+    }
+    .foot2{
+        background-color:#002844 ;
+        height: 200px ; 
+        color:rgb(218, 211, 211);
+        text-decoration:none;
+        display:flex ;
+        align-items: center;
+        font-size: 1.8rem;
+    }
+    .foot3{
+        background-color: #014372;
+        color:white;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    
+}
+ul a{
+color:white;
+    margin-top: 10px;
+    display: block ;
+    font-size: 1.3rem;
+}

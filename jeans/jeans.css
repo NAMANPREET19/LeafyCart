@@ -1,0 +1,89 @@
+
+body{
+   background-color: rgb(228, 225, 225);
+}
+.items-container{
+    display: flex;
+    flex-direction: row ;
+    flex-wrap: wrap;
+    justify-content:flex-start;
+    margin-left: 10px;
+    height: auto; 
+    width: 90vw;
+    margin-bottom: 40px;
+    margin-top: 100px;
+}
+.item-container {
+    width:250px;
+    height:400px ;
+     margin-left: 10%;
+     margin-bottom: 5%;
+
+}
+.pic {
+    width: 250px  ;
+    height:70% ;
+    
+}
+.rating{
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 0;
+}
+.companyname{
+   margin-top: 0;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.itemname{
+  color: #535766;
+    font-size: 20px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+}
+.originalprice{
+ text-decoration: line-through;
+    color: #64666d;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+.discountedprice{
+ font-size: 14px;
+    font-weight: 700;
+    color: #212433;
+}
+.addtobag{
+    margin-top: 5px;
+    border-radius: 4px;
+    height: 30px;
+    color: aliceblue;
+    background-color: rgb(54, 54, 90);
+    cursor:pointer;
+    }
+    .cart{
+  position: relative;
+  cursor: pointer;
+    }
+.bagitem-count{
+  position: absolute;
+  top: -5px;
+  right: 16px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  padding: 2px 6px;
+}
